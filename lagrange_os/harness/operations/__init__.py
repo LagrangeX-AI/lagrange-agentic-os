@@ -1,0 +1,1 @@
+"""Harness operation lifecycle domain."""

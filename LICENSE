@@ -1,0 +1,41 @@
+# Lagrange Agentic OS License Notice
+
+This repository is released under a dual-license structure:
+
+1. Software code is licensed under the PolyForm Noncommercial License 1.0.0:
+   https://polyformproject.org/licenses/noncommercial/1.0.0/
+2. Documentation is licensed under the Creative Commons
+   Attribution-NonCommercial-ShareAlike 4.0 International License:
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Commercial use is not permitted under these public license terms.
+Commercial use, production deployment, paid service use, redistribution for
+commercial purposes, or integration into commercial products requires separate
+written permission from the project owner.
+
+## Software Code
+
+Unless a file says otherwise, source code, tests, configuration files, examples,
+and scripts in this repository are licensed under:
+
+PolyForm Noncommercial License 1.0.0
+
+Required Notice: Copyright (c) 2026 Lagrange AI. All rights reserved.
+
+## Documentation
+
+Unless a file says otherwise, Markdown documentation and other prose
+documentation in this repository are licensed under:
+
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+## No Trademark License
+
+This license notice does not grant any rights to use the names, logos,
+trademarks, or branding of Lagrange AI or Lagrange Agentic OS except as needed
+for attribution and ordinary reference to this project.
+
+## Separate Commercial Licensing
+
+For commercial licensing, production use, or use outside the public license
+scope, please contact the project owner for separate written permission.
